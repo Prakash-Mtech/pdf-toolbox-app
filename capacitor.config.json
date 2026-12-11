@@ -1,0 +1,9 @@
+{
+  "appId": "com.local.pdftoolbox",
+  "appName": "PDF Toolbox",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "pdf-toolbox-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PDF Toolbox Android wrapper (Capacitor)",
+  "scripts": {
+    "prepare:android": "npx cap add android",
+    "sync": "npx cap sync android",
+    "open": "npx cap open android",
+    "build:debug": "cd android && gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/core": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.0.0"
+  }
+}
